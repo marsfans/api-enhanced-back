@@ -1,0 +1,9 @@
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index.js" }],
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{module,public,data,plugins,util}/**",
+      "maxDuration": 60
+    }
+  }
+}
